@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Shaadi.com</title>
+</head>
+<body>
+    <h1>Shaadi.com</h1>
+    <h2>Registration Form</h2>
+    <hr>
+    <form>
+        <p>
+            <label>Name:</label><br>
+            <input type="text" name="name" required>
+        </p>
+        <p>
+            <label>Email Address:</label><br>
+            <input type="email" name="email" required>
+        </p>
+        <p>
+            <label>Date of Birth:</label><br>
+            <input type="date" name="dob" required>
+        </p>
+        <p>
+            <label>Gender:</label><br>
+            <input type="radio" name="gender" value="male" id="male">
+            <label for="male">Male</label>
+            <input type="radio" name="gender" value="female" id="female">
+            <label for="female">Female</label>
+        </p>
+        <p>
+            <label>Interests:</label><br>
+            <input type="checkbox" name="hobbies" value="cooking" id="cook">
+            <label for="cook">Singing</label><br>
+            <input type="checkbox" name="hobbies" value="travelling" id="travel">
+            <label for="travel">Travelling</label><br>
+            <input type="checkbox" name="hobbies" value="reading" id="read">
+            <label for="read">Reading</label>
+        </p>
+        <p>
+            <label>Upload Profile Photo:</label><br>
+            <input type="file" name="profilepic">
+        </p>
+        <hr>
+        <p>
+            <input type="submit" value="Create Profile">
+        </p>
+    </form>
+</body>
+</html>
