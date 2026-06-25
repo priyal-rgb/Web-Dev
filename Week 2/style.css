@@ -1,0 +1,45 @@
+body{
+    background-color: black;
+    color: white;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+header{
+    padding: 20px;
+}
+header h1{
+    color: red;
+    display: inline;
+    float: left;
+}
+
+header button{
+    background-color: red;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 4px;
+    float: right;
+}
+main{
+    padding-top: 80px;
+    clear: both;
+}
+main h2{
+    font-size: 40px;
+}
+main p{
+    font-size: 20px;
+}
+form input{
+    padding: 15px;
+    width: 300px;
+    font-size: 16px;
+}
+form button{
+    background-color: red;
+    color: white;
+    border: none;
+    padding: 15px 25px;
+    font-size: 16px;
+}
